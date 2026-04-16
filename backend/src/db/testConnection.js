@@ -6,7 +6,7 @@ const testConnection = async () => {
     console.log('PostgreSQL connected successfully');
     client.release();
   } catch (error) {
-    console.error('PostgreSQL connection failed:', error.message);
+    console.error('PostgreSQL connection failed FULL:', error);
   }
 };
 
